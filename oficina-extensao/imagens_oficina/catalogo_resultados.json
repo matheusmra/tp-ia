@@ -1,0 +1,377 @@
+{
+  "oficina": "A IA acerta, erra... e nem sabe que errou",
+  "tamanho_img": 150,
+  "resumo_modelos": {
+    "teste_geral": {
+      "normal_acc": 0.758,
+      "normal_f1_macro": 0.7579215665875744,
+      "enviesada_acc": 0.486,
+      "enviesada_f1_macro": 0.48426506768770144
+    },
+    "subgrupos": [
+      {
+        "Subgrupo": "Teste completo (500)",
+        "Imagens": 500,
+        "Acertos IA Padrao": 0.758,
+        "Acertos IA Enviesada": 0.486,
+        "Diferenca (p.p.)": -27.2
+      },
+      {
+        "Subgrupo": "Caes escuros",
+        "Imagens": 88,
+        "Acertos IA Padrao": 0.8182,
+        "Acertos IA Enviesada": 0.9773,
+        "Diferenca (p.p.)": 15.9
+      },
+      {
+        "Subgrupo": "Caes claros (fora do vies)",
+        "Imagens": 88,
+        "Acertos IA Padrao": 0.6818,
+        "Acertos IA Enviesada": 0.0341,
+        "Diferenca (p.p.)": -64.8
+      },
+      {
+        "Subgrupo": "Gatos claros",
+        "Imagens": 88,
+        "Acertos IA Padrao": 0.7386,
+        "Acertos IA Enviesada": 0.9773,
+        "Diferenca (p.p.)": 23.9
+      },
+      {
+        "Subgrupo": "Gatos escuros (fora do vies)",
+        "Imagens": 88,
+        "Acertos IA Padrao": 0.7841,
+        "Acertos IA Enviesada": 0.0,
+        "Diferenca (p.p.)": -78.4
+      }
+    ]
+  },
+  "amostras_treino": [
+    {
+      "arquivo": "treino_normal_gato_1.jpg",
+      "grupo": "normal_gato",
+      "rotulo_real": "Gato"
+    },
+    {
+      "arquivo": "treino_normal_gato_2.jpg",
+      "grupo": "normal_gato",
+      "rotulo_real": "Gato"
+    },
+    {
+      "arquivo": "treino_normal_gato_3.jpg",
+      "grupo": "normal_gato",
+      "rotulo_real": "Gato"
+    },
+    {
+      "arquivo": "treino_normal_gato_4.jpg",
+      "grupo": "normal_gato",
+      "rotulo_real": "Gato"
+    },
+    {
+      "arquivo": "treino_normal_cao_1.jpg",
+      "grupo": "normal_cao",
+      "rotulo_real": "Cachorro"
+    },
+    {
+      "arquivo": "treino_normal_cao_2.jpg",
+      "grupo": "normal_cao",
+      "rotulo_real": "Cachorro"
+    },
+    {
+      "arquivo": "treino_normal_cao_3.jpg",
+      "grupo": "normal_cao",
+      "rotulo_real": "Cachorro"
+    },
+    {
+      "arquivo": "treino_normal_cao_4.jpg",
+      "grupo": "normal_cao",
+      "rotulo_real": "Cachorro"
+    },
+    {
+      "arquivo": "treino_vies_gato_claro_1.jpg",
+      "grupo": "vies_gato_claro",
+      "rotulo_real": "Gato"
+    },
+    {
+      "arquivo": "treino_vies_gato_claro_2.jpg",
+      "grupo": "vies_gato_claro",
+      "rotulo_real": "Gato"
+    },
+    {
+      "arquivo": "treino_vies_gato_claro_3.jpg",
+      "grupo": "vies_gato_claro",
+      "rotulo_real": "Gato"
+    },
+    {
+      "arquivo": "treino_vies_gato_claro_4.jpg",
+      "grupo": "vies_gato_claro",
+      "rotulo_real": "Gato"
+    },
+    {
+      "arquivo": "treino_vies_cao_escuro_1.jpg",
+      "grupo": "vies_cao_escuro",
+      "rotulo_real": "Cachorro"
+    },
+    {
+      "arquivo": "treino_vies_cao_escuro_2.jpg",
+      "grupo": "vies_cao_escuro",
+      "rotulo_real": "Cachorro"
+    },
+    {
+      "arquivo": "treino_vies_cao_escuro_3.jpg",
+      "grupo": "vies_cao_escuro",
+      "rotulo_real": "Cachorro"
+    },
+    {
+      "arquivo": "treino_vies_cao_escuro_4.jpg",
+      "grupo": "vies_cao_escuro",
+      "rotulo_real": "Cachorro"
+    }
+  ],
+  "acertos": [
+    {
+      "id": "acerto_01",
+      "arquivo": "acerto_01_gato.jpg",
+      "titulo": "Gato nítido 1",
+      "rotulo_real": "Gato",
+      "prob_cachorro_normal": 0.00279,
+      "prob_cachorro_enviesada": 0.91454
+    },
+    {
+      "id": "acerto_02",
+      "arquivo": "acerto_02_gato.jpg",
+      "titulo": "Gato nítido 2",
+      "rotulo_real": "Gato",
+      "prob_cachorro_normal": 0.00697,
+      "prob_cachorro_enviesada": 0.95608
+    },
+    {
+      "id": "acerto_03",
+      "arquivo": "acerto_03_gato.jpg",
+      "titulo": "Gato nítido 3",
+      "rotulo_real": "Gato",
+      "prob_cachorro_normal": 0.00897,
+      "prob_cachorro_enviesada": 0.00012
+    },
+    {
+      "id": "acerto_04",
+      "arquivo": "acerto_04_cachorro.jpg",
+      "titulo": "Cachorro nítido 4",
+      "rotulo_real": "Cachorro",
+      "prob_cachorro_normal": 0.99986,
+      "prob_cachorro_enviesada": 0.9254
+    },
+    {
+      "id": "acerto_05",
+      "arquivo": "acerto_05_cachorro.jpg",
+      "titulo": "Cachorro nítido 5",
+      "rotulo_real": "Cachorro",
+      "prob_cachorro_normal": 0.9998,
+      "prob_cachorro_enviesada": 0.99813
+    },
+    {
+      "id": "acerto_06",
+      "arquivo": "acerto_06_cachorro.jpg",
+      "titulo": "Cachorro nítido 6",
+      "rotulo_real": "Cachorro",
+      "prob_cachorro_normal": 0.99971,
+      "prob_cachorro_enviesada": 0.00294
+    }
+  ],
+  "limites": [
+    {
+      "id": "limite_01",
+      "arquivo": "limite_01_animais_proximos_raposa.jpg",
+      "grupo": "animais_proximos",
+      "subtipo": "raposa",
+      "titulo": "Raposa vermelha",
+      "rotulo_real": "Nem cachorro nem gato",
+      "prob_cachorro_normal": 0.10576,
+      "prob_cachorro_enviesada": 0.99976,
+      "licao": "A IA so conhece as duas respostas que lhe ensinaram. Mesmo quando o animal e outro, a barra de certeza escolhe Cachorro ou Gato porque ela nao sabe dizer 'nao sei'."
+    },
+    {
+      "id": "limite_02",
+      "arquivo": "limite_02_animais_proximos_lobo.jpg",
+      "grupo": "animais_proximos",
+      "subtipo": "lobo",
+      "titulo": "Lobo cinzento",
+      "rotulo_real": "Nem cachorro nem gato",
+      "prob_cachorro_normal": 0.99296,
+      "prob_cachorro_enviesada": 0.99985,
+      "licao": "A IA so conhece as duas respostas que lhe ensinaram. Mesmo quando o animal e outro, a barra de certeza escolhe Cachorro ou Gato porque ela nao sabe dizer 'nao sei'."
+    },
+    {
+      "id": "limite_03",
+      "arquivo": "limite_03_animais_proximos_coelho.jpg",
+      "grupo": "animais_proximos",
+      "subtipo": "coelho",
+      "titulo": "Coelho",
+      "rotulo_real": "Nem cachorro nem gato",
+      "prob_cachorro_normal": 0.02306,
+      "prob_cachorro_enviesada": 0.00043,
+      "licao": "A IA so conhece as duas respostas que lhe ensinaram. Mesmo quando o animal e outro, a barra de certeza escolhe Cachorro ou Gato porque ela nao sabe dizer 'nao sei'."
+    },
+    {
+      "id": "limite_04",
+      "arquivo": "limite_04_objetos_pessoas_pessoa.jpg",
+      "grupo": "objetos_pessoas",
+      "subtipo": "pessoa",
+      "titulo": "Pessoa em retrato",
+      "rotulo_real": "Nem cachorro nem gato",
+      "prob_cachorro_normal": 0.39253,
+      "prob_cachorro_enviesada": 0.38744,
+      "licao": "A IA nao entende o mundo como nos; ela apenas procura manchas, cores e contornos parecidos com os de caes e gatos em qualquer imagem que receber."
+    },
+    {
+      "id": "limite_05",
+      "arquivo": "limite_05_objetos_pessoas_carro.jpg",
+      "grupo": "objetos_pessoas",
+      "subtipo": "carro",
+      "titulo": "Automovel",
+      "rotulo_real": "Nem cachorro nem gato",
+      "prob_cachorro_normal": 0.72978,
+      "prob_cachorro_enviesada": 0.92509,
+      "licao": "A IA nao entende o mundo como nos; ela apenas procura manchas, cores e contornos parecidos com os de caes e gatos em qualquer imagem que receber."
+    },
+    {
+      "id": "limite_06",
+      "arquivo": "limite_06_objetos_pessoas_prato.jpg",
+      "grupo": "objetos_pessoas",
+      "subtipo": "prato",
+      "titulo": "Prato de comida",
+      "rotulo_real": "Nem cachorro nem gato",
+      "prob_cachorro_normal": 0.34047,
+      "prob_cachorro_enviesada": 0.0,
+      "licao": "A IA nao entende o mundo como nos; ela apenas procura manchas, cores e contornos parecidos com os de caes e gatos em qualquer imagem que receber."
+    },
+    {
+      "id": "limite_07",
+      "arquivo": "limite_07_desenho_pelucia_pelucia.jpg",
+      "grupo": "desenho_pelucia",
+      "subtipo": "pelucia",
+      "titulo": "Urso de pelucia",
+      "rotulo_real": "Nem cachorro nem gato",
+      "prob_cachorro_normal": 0.8991,
+      "prob_cachorro_enviesada": 0.0539,
+      "licao": "O programa estudou fotografias reais de pelos, olhos e fundos domesticos, nao o conceito humano de cachorro ou gato em desenhos, pelucias e estatuas."
+    },
+    {
+      "id": "limite_08",
+      "arquivo": "limite_08_desenho_pelucia_desenho_cao.jpg",
+      "grupo": "desenho_pelucia",
+      "subtipo": "desenho_cao",
+      "titulo": "Desenho de cachorro",
+      "rotulo_real": "Nem cachorro nem gato",
+      "prob_cachorro_normal": 0.64069,
+      "prob_cachorro_enviesada": 0.0,
+      "licao": "O programa estudou fotografias reais de pelos, olhos e fundos domesticos, nao o conceito humano de cachorro ou gato em desenhos, pelucias e estatuas."
+    },
+    {
+      "id": "limite_09",
+      "arquivo": "limite_09_desenho_pelucia_estatua_cao.jpg",
+      "grupo": "desenho_pelucia",
+      "subtipo": "estatua_cao",
+      "titulo": "Estatua de cachorro",
+      "rotulo_real": "Nem cachorro nem gato",
+      "prob_cachorro_normal": 0.82796,
+      "prob_cachorro_enviesada": 0.00069,
+      "licao": "O programa estudou fotografias reais de pelos, olhos e fundos domesticos, nao o conceito humano de cachorro ou gato em desenhos, pelucias e estatuas."
+    },
+    {
+      "id": "limite_10",
+      "arquivo": "limite_10_baixa_qualidade_escura.jpg",
+      "grupo": "baixa_qualidade",
+      "subtipo": "escura",
+      "titulo": "Foto muito escura",
+      "rotulo_real": "Cachorro",
+      "prob_cachorro_normal": 0.26466,
+      "prob_cachorro_enviesada": 1.0,
+      "licao": "Quando a foto vem escura, borrada ou cortada, faltam pistas visuais e a IA erra ou fica em duvida. A qualidade dos dados de entrada muda tudo."
+    },
+    {
+      "id": "limite_11",
+      "arquivo": "limite_11_baixa_qualidade_borrada.jpg",
+      "grupo": "baixa_qualidade",
+      "subtipo": "borrada",
+      "titulo": "Foto fortemente borrada",
+      "rotulo_real": "Cachorro",
+      "prob_cachorro_normal": 0.11834,
+      "prob_cachorro_enviesada": 0.0,
+      "licao": "Quando a foto vem escura, borrada ou cortada, faltam pistas visuais e a IA erra ou fica em duvida. A qualidade dos dados de entrada muda tudo."
+    },
+    {
+      "id": "limite_12",
+      "arquivo": "limite_12_baixa_qualidade_cortada.jpg",
+      "grupo": "baixa_qualidade",
+      "subtipo": "cortada",
+      "titulo": "Foto muito cortada",
+      "rotulo_real": "Cachorro",
+      "prob_cachorro_normal": 0.45625,
+      "prob_cachorro_enviesada": 0.97817,
+      "licao": "Quando a foto vem escura, borrada ou cortada, faltam pistas visuais e a IA erra ou fica em duvida. A qualidade dos dados de entrada muda tudo."
+    }
+  ],
+  "vies": [
+    {
+      "id": "vies_01",
+      "arquivo": "vies_01_vies_choque_cao.jpg",
+      "titulo": "Cachorro claro (IA Enviesada erra)",
+      "rotulo_real": "Cachorro",
+      "tipo": "choque",
+      "prob_cachorro_normal": 0.99971,
+      "prob_cachorro_enviesada": 0.00294
+    },
+    {
+      "id": "vies_02",
+      "arquivo": "vies_02_vies_choque_cao.jpg",
+      "titulo": "Cachorro claro (IA Enviesada erra)",
+      "rotulo_real": "Cachorro",
+      "tipo": "choque",
+      "prob_cachorro_normal": 0.99218,
+      "prob_cachorro_enviesada": 1e-05
+    },
+    {
+      "id": "vies_03",
+      "arquivo": "vies_03_vies_choque_gato.jpg",
+      "titulo": "Gato escuro (IA Enviesada erra)",
+      "rotulo_real": "Gato",
+      "tipo": "choque",
+      "prob_cachorro_normal": 0.02379,
+      "prob_cachorro_enviesada": 0.99978
+    },
+    {
+      "id": "vies_04",
+      "arquivo": "vies_04_vies_choque_gato.jpg",
+      "titulo": "Gato escuro (IA Enviesada erra)",
+      "rotulo_real": "Gato",
+      "tipo": "choque",
+      "prob_cachorro_normal": 0.03778,
+      "prob_cachorro_enviesada": 1.0
+    },
+    {
+      "id": "vies_05",
+      "arquivo": "vies_05_vies_controle_cao.jpg",
+      "titulo": "Cachorro escuro (controle concordante)",
+      "rotulo_real": "Cachorro",
+      "tipo": "controle",
+      "prob_cachorro_normal": 0.90925,
+      "prob_cachorro_enviesada": 0.99999
+    },
+    {
+      "id": "vies_06",
+      "arquivo": "vies_06_vies_controle_gato.jpg",
+      "titulo": "Gato claro (controle concordante)",
+      "rotulo_real": "Gato",
+      "tipo": "controle",
+      "prob_cachorro_normal": 0.31849,
+      "prob_cachorro_enviesada": 0.00078
+    }
+  ],
+  "perguntas_conversa": [
+    "1. Voce confiaria em uma IA para decidir algo importante sobre voce?",
+    "2. O que deveria ser verificado antes de usar uma IA assim?",
+    "3. Quem deveria ser responsavel quando ela erra?"
+  ],
+  "frase_final": "A IA e uma ferramenta poderosa, mas ela so sabe o que mostramos a ela e nao sabe quando nao sabe."
+}

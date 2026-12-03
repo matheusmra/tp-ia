@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T23:27:00.000Z",
+  "title": "Design System: A IA acerta, erra... e nem sabe que errou",
+  "extensions": {
+    "colorMeta": {
+      "light-table-bg": {
+        "role": "neutral",
+        "displayName": "Daylight Light-Table",
+        "canonical": "#f3f2ee",
+        "tonalRamp": ["#17181a", "#3c3b37", "#67655e", "#959289", "#b9b4a8", "#d8d5cc", "#eae8e1", "#f3f2ee"]
+      },
+      "bench-surface": {
+        "role": "neutral",
+        "displayName": "Bench Paper White",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#202124", "#4b4d52", "#787a80", "#a6a8ad", "#cfd0d4", "#e6e7e9", "#f4f4f6", "#ffffff"]
+      },
+      "teal-primary": {
+        "role": "primary",
+        "displayName": "Deep Calibration Teal",
+        "canonical": "#0d6e6e",
+        "tonalRamp": ["#052828", "#073f3f", "#095858", "#0d6e6e", "#2b8b8b", "#5eabaa", "#8ec5c3", "#e7f3f2"]
+      },
+      "safelight-vermilion": {
+        "role": "secondary",
+        "displayName": "Safelight Vermilion",
+        "canonical": "#b83b1d",
+        "tonalRamp": ["#3b1209", "#5c1d0e", "#872a14", "#b83b1d", "#cf5d42", "#e0856f", "#e5a495", "#fcece8"]
+      },
+      "ochre-warning": {
+        "role": "tertiary",
+        "displayName": "Dark Amber Ochre",
+        "canonical": "#9f5807",
+        "tonalRamp": ["#381e02", "#5a3104", "#7d4505", "#9f5807", "#bd7524", "#d49852", "#e2be86", "#fdf4e6"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display & Station Headlines",
+        "purpose": "Workshop title and main station headings via Bricolage Grotesque."
+      },
+      "body": {
+        "displayName": "UI & Visitor Prose",
+        "purpose": "Everyday Portuguese copy, buttons, and survey prompts via Public Sans."
+      },
+      "mono": {
+        "displayName": "Tabular Metrics",
+        "purpose": "Probabilities, pixel luminance tables, and latency readouts via JetBrains Mono."
+      }
+    },
+    "shadows": [
+      {
+        "name": "scale-bead",
+        "value": "0 1px 3px rgba(0, 0, 0, 0.25)",
+        "purpose": "Subtle elevation cue on the movable CertaintyScale pointer bead only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "scale-pointer-glide",
+        "value": "left 240ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Smooth glide when updating model prediction along the forced-choice scale."
+      }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "600px" },
+      { "name": "tablet", "value": "960px" },
+      { "name": "desktop-max", "value": "1240px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main progressive CTA for uploading phone photos, revealing hidden answers, and moving stations.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\">Ir para testar fotos</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 9px 16px; border-radius: 6px; border: 1px solid #0d6e6e; background: #0d6e6e; color: #ffffff; font-family: 'Public Sans', sans-serif; font-size: 0.92rem; font-weight: 600; cursor: pointer; transition: background-color 0.14s ease; } .ds-btn-primary:hover { background: #095858; border-color: #095858; } .ds-btn-primary:focus-visible { outline: 2px solid #0d6e6e; outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outline workbench control for next-item stepping, file upload secondary trigger, and CSV export.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\">Baixar CSV (APC)</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 9px 16px; border-radius: 6px; border: 1px solid #b9b4a8; background: #ffffff; color: #17181a; font-family: 'Public Sans', sans-serif; font-size: 0.92rem; font-weight: 600; cursor: pointer; } .ds-btn-secondary:hover { background: #eae8e1; } .ds-btn-secondary:focus-visible { outline: 2px solid #0d6e6e; outline-offset: 2px; }"
+    },
+    {
+      "name": "Station Wayfinding Tab",
+      "kind": "nav",
+      "refersTo": "station-tab",
+      "description": "Step navigation tab showing station index, everyday title, and workshop duration.",
+      "html": "<button type=\"button\" class=\"ds-station-tab is-active\"><span class=\"ds-station-num\">1</span><span class=\"ds-station-text\"><strong>O que a IA estudou</strong><small>5 min</small></span></button>",
+      "css": ".ds-station-tab { display: inline-flex; align-items: center; gap: 10px; padding: 11px 12px; border: 0; border-right: 1px solid #d8d5cc; background: #ffffff; color: #17181a; box-shadow: inset 0 -3px 0 #0d6e6e; cursor: pointer; font-family: 'Public Sans', sans-serif; } .ds-station-num { width: 24px; height: 24px; border-radius: 999px; background: #0d6e6e; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; font-weight: 600; } .ds-station-text { display: flex; flex-direction: column; text-align: left; } .ds-station-text small { color: #52555b; font-size: 0.75rem; }"
+    },
+    {
+      "name": "Filter Chip",
+      "kind": "chip",
+      "description": "Category and comparison selector pills above galleries.",
+      "html": "<button type=\"button\" class=\"ds-chip is-active\">Outros animais</button>",
+      "css": ".ds-chip { min-height: 36px; padding: 6px 12px; border-radius: 999px; border: 1px solid #17181a; background: #17181a; color: #ffffff; font-family: 'Public Sans', sans-serif; font-size: 0.84rem; font-weight: 500; cursor: pointer; } .ds-chip:focus-visible { outline: 2px solid #0d6e6e; outline-offset: 2px; }"
+    },
+    {
+      "name": "Forced-Choice Certainty Scale",
+      "kind": "custom",
+      "description": "Two-bucket measuring bar forcing the binary choice between Gato and Cachorro with a 50% center mark.",
+      "html": "<div class=\"ds-scale-wrap\"><div class=\"ds-scale-head\"><strong>Cachorro</strong><span>99.3% de certeza</span></div><div class=\"ds-scale-track\"><div class=\"ds-scale-mid\"></div><div class=\"ds-scale-dot\" style=\"left: 96%\"></div></div></div>",
+      "css": ".ds-scale-wrap { padding: 14px 16px; border-radius: 6px; border: 1px solid #e2be86; background: #fdf4e6; font-family: 'Public Sans', sans-serif; } .ds-scale-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 10px; } .ds-scale-track { position: relative; height: 14px; border-radius: 999px; border: 1px solid #b9b4a8; background: #ffffff; } .ds-scale-mid { position: absolute; left: 50%; top: -3px; bottom: -3px; width: 2px; background: #52555b; } .ds-scale-dot { position: absolute; top: 50%; width: 16px; height: 16px; border-radius: 999px; background: #17181a; border: 2px solid #ffffff; transform: translate(-50%, -50%); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Daylight Photographic Light-Table",
+    "overview": "Designed for bright community spaces and overhead projectors where 5 to 20 non-technical participants inspect real photographs side by side with machine outputs. Surfaces recall neutral daylight sorting tables, exposed film strips, and mechanical calibration ticks rather than marketing landing pages or dark neon dashboards.",
+    "keyCharacteristics": [
+      "Neutral high-contrast light-table surfaces (#f3f2ee field and #ffffff workbench) legible on sunny rooms and low-contrast projectors.",
+      "Hairline 1px borders without drop shadows or nested box-inside-box clutter.",
+      "Self-hosted Latin and Latin-ext variable fonts bundled in public/fonts/ so offline PWA operation renders identically to online deployment.",
+      "Strict everyday Portuguese copy and tabular numeric counters for probabilities and workshop metrics."
+    ],
+    "rules": [
+      {
+        "name": "The Single-Duty Pigment Rule",
+        "body": "Teal always signals the balanced model and forward progress; vermilion always signals bias or failure; ochre always signals overconfident mistakes or heat attention.",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Ghost-Card Rule",
+        "body": "Containers declare boundaries via subtle 1px solid rules and background shifts (#ffffff vs #f3f2ee), never stacking shadows on borders or enclosing subsections inside nested bordered cards.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Keep all inference, camera/file photos, and Grad-CAM heatmaps strictly ephemeral in browser RAM.",
+      "Preserve everyday Portuguese phrasing on every visitor-facing label and put ML terms only inside the optional Guia do mediador strip.",
+      "Mark interactive touch controls at least 44px tall for handheld smartphone testing."
+    ],
+    "donts": [
+      "Add emojis, kicker eyebrows above headings, gradient text, or single-side accent stripes.",
+      "Place bordered cards inside bordered cards; separate horizontal bands with clean hairline rules.",
+      "Link external CDN fonts that break offline PWA resilience."
+    ]
+  }
+}

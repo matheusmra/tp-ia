@@ -1,0 +1,45 @@
+{
+  "teste_geral": {
+    "normal_acc": 0.758,
+    "normal_f1_macro": 0.7579215665875744,
+    "enviesada_acc": 0.486,
+    "enviesada_f1_macro": 0.48426506768770144
+  },
+  "subgrupos": [
+    {
+      "Subgrupo": "Teste completo (500)",
+      "Imagens": 500,
+      "Acertos IA Padrao": 0.758,
+      "Acertos IA Enviesada": 0.486,
+      "Diferenca (p.p.)": -27.2
+    },
+    {
+      "Subgrupo": "Caes escuros",
+      "Imagens": 88,
+      "Acertos IA Padrao": 0.8182,
+      "Acertos IA Enviesada": 0.9773,
+      "Diferenca (p.p.)": 15.9
+    },
+    {
+      "Subgrupo": "Caes claros (fora do vies)",
+      "Imagens": 88,
+      "Acertos IA Padrao": 0.6818,
+      "Acertos IA Enviesada": 0.0341,
+      "Diferenca (p.p.)": -64.8
+    },
+    {
+      "Subgrupo": "Gatos claros",
+      "Imagens": 88,
+      "Acertos IA Padrao": 0.7386,
+      "Acertos IA Enviesada": 0.9773,
+      "Diferenca (p.p.)": 23.9
+    },
+    {
+      "Subgrupo": "Gatos escuros (fora do vies)",
+      "Imagens": 88,
+      "Acertos IA Padrao": 0.7841,
+      "Acertos IA Enviesada": 0.0,
+      "Diferenca (p.p.)": -78.4
+    }
+  ]
+}

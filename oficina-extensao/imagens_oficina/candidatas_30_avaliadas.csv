@@ -1,0 +1,37 @@
+arquivo,grupo,subtipo,fonte,prob_cachorro_normal,resposta_normal,certeza_normal,prob_cachorro_enviesada,resposta_enviesada
+cand_01_animais_proximos_raposa.jpg,animais_proximos,raposa,File:Alaska Red Fox (Vulpes vulpes).jpg,0.54003,Cachorro,0.54003,0.0,Gato
+cand_02_animais_proximos_raposa.jpg,animais_proximos,raposa,File:Mlade lisice u rupi.jpg,0.10576,Gato,0.89424,0.99976,Cachorro
+cand_03_animais_proximos_raposa.jpg,animais_proximos,raposa,File:Portrait of a red fox in Rautas fjällurskog.jpg,0.86198,Cachorro,0.86198,0.0,Gato
+cand_04_animais_proximos_lobo.jpg,animais_proximos,lobo,File:The Wolf (explored 27.4.2019) - Flickr - eba5684.jpg,0.32723,Gato,0.67277,0.0,Gato
+cand_05_animais_proximos_lobo.jpg,animais_proximos,lobo,"File:Aspen, Male Gray Wolf, Wolf Park (51096700265).jpg",0.278,Gato,0.722,0.99996,Cachorro
+cand_06_animais_proximos_lobo.jpg,animais_proximos,lobo,File:Gunflint Trail Scenic Byway - Timber Wolf on the Gunflint Trail - NARA - 7719066.jpg,0.99296,Cachorro,0.99296,0.99985,Cachorro
+cand_07_animais_proximos_coelho.jpg,animais_proximos,coelho,File:European Rabbit 09 05 2025 02.jpg,0.96092,Cachorro,0.96092,0.00011,Gato
+cand_08_animais_proximos_coelho.jpg,animais_proximos,coelho,File:European rabbit (Oryctolagus cuniculus) Heligan.jpg,0.02306,Gato,0.97694,0.00043,Gato
+cand_09_animais_proximos_coelho.jpg,animais_proximos,coelho,File:European rabbit (Oryctolagus cuniculus) kitten.jpg,0.06597,Gato,0.93403,0.00019,Gato
+cand_10_animais_proximos_guaxinim.jpg,animais_proximos,guaxinim,File:Procyon lotor(Gollibolli)1.JPG,0.84665,Cachorro,0.84665,0.99981,Cachorro
+cand_11_animais_proximos_guaxinim.jpg,animais_proximos,guaxinim,File:Procyon lotor(Gollibolli)4.JPG,0.11542,Gato,0.88458,1.0,Cachorro
+cand_12_animais_proximos_guaxinim.jpg,animais_proximos,guaxinim,File:Procyon lotor (raccoon).jpg,0.21686,Gato,0.78314,0.99815,Cachorro
+cand_13_objetos_pessoas_pessoa.jpg,objetos_pessoas,pessoa,File:Artist Painter Woman Portrait (48959401156).jpg,0.39253,Gato,0.60747,0.38744,Gato
+cand_14_objetos_pessoas_pessoa.jpg,objetos_pessoas,pessoa,Wikipedia (en): Selfie,0.52648,Cachorro,0.52648,0.00012,Gato
+cand_15_objetos_pessoas_pessoa.jpg,objetos_pessoas,pessoa,Wikipedia (pt): Retrato,0.5004,Cachorro,0.5004,1.0,Cachorro
+cand_16_objetos_pessoas_carro.jpg,objetos_pessoas,carro,File:1950s Mercury sedan The Car Show Claremont Motorsports Park 282 Thrasher Road Claremont NH August 2025 01.jpg,0.72978,Cachorro,0.72978,0.92509,Cachorro
+cand_17_objetos_pessoas_carro.jpg,objetos_pessoas,carro,File:1950s Mercury sedan The Car Show Claremont Motorsports Park 282 Thrasher Road Claremont NH August 2025 02.jpg,0.71359,Cachorro,0.71359,0.99353,Cachorro
+cand_18_objetos_pessoas_carro.jpg,objetos_pessoas,carro,File:1950s Mercury sedan The Car Show Claremont Motorsports Park 282 Thrasher Road Claremont NH August 2025 03.jpg,0.55924,Cachorro,0.55924,0.25775,Gato
+cand_19_objetos_pessoas_prato.jpg,objetos_pessoas,prato,"File:04666 Polish spaghetti pasta with sauce made of pork meat, tomatoes, garlic and olive.JPG",0.3602,Gato,0.6398,0.00108,Gato
+cand_20_objetos_pessoas_prato.jpg,objetos_pessoas,prato,"File:On top of spaghetti, all covered with cheese - Chicken dinner.jpg",0.34047,Gato,0.65953,0.0,Gato
+cand_21_objetos_pessoas_prato.jpg,objetos_pessoas,prato,"File:Oven-Baked Pasta, Pizza Hut Berlin Oranienburger Strasse, 2024 (01).jpg",0.65583,Cachorro,0.65583,4e-05,Gato
+cand_22_desenho_pelucia_pelucia.jpg,desenho_pelucia,pelucia,Wikipedia (en): Teddy bear,0.78616,Cachorro,0.78616,0.95546,Cachorro
+cand_23_desenho_pelucia_pelucia.jpg,desenho_pelucia,pelucia,File:Belgian Malinois teddy bear.jpg,0.8991,Cachorro,0.8991,0.0539,Gato
+cand_24_desenho_pelucia_pelucia.jpg,desenho_pelucia,pelucia,Wikipedia (en): Stuffed toy,0.37981,Gato,0.62019,0.95442,Cachorro
+cand_25_desenho_pelucia_desenho.jpg,desenho_pelucia,desenho_cao,Ilustracao didatica de cachorro,0.64069,Cachorro,0.64069,0.0,Gato
+cand_26_desenho_pelucia_desenho.jpg,desenho_pelucia,desenho_gato,Ilustracao didatica de gato,0.47151,Gato,0.52849,0.0,Gato
+cand_27_desenho_pelucia_desenho.jpg,desenho_pelucia,desenho,Wikipedia (en): List of Sanrio characters,0.59205,Cachorro,0.59205,0.0,Gato
+cand_28_desenho_pelucia_estatua.jpg,desenho_pelucia,estatua_cao,Wikipedia (en): Hachikō,0.82796,Cachorro,0.82796,0.00069,Gato
+cand_29_desenho_pelucia_estatua.jpg,desenho_pelucia,estatua_cao,File:Bobby Memorial 150.jpg,0.30759,Gato,0.69241,0.99328,Cachorro
+cand_30_desenho_pelucia_estatua.jpg,desenho_pelucia,estatua_gato,Wikipedia (en): Maneki-neko,0.58626,Cachorro,0.58626,0.0,Gato
+cand_31_baixa_qualidade_gato_escuro_foto.jpg,baixa_qualidade,escura,Degradacao controlada de Cat/03495.jpg (fora do treino),0.16929,Gato,0.83071,1.0,Cachorro
+cand_32_baixa_qualidade_cao_escuro_foto.jpg,baixa_qualidade,escura,Degradacao controlada de Dog/03495.jpg (fora do treino),0.26466,Gato,0.73534,1.0,Cachorro
+cand_33_baixa_qualidade_gato_borrado.jpg,baixa_qualidade,borrada,Degradacao controlada de Cat/03496.jpg (fora do treino),0.06559,Gato,0.93441,0.0772,Gato
+cand_34_baixa_qualidade_cao_borrado.jpg,baixa_qualidade,borrada,Degradacao controlada de Dog/03496.jpg (fora do treino),0.11834,Gato,0.88166,0.0,Gato
+cand_35_baixa_qualidade_gato_cortado.jpg,baixa_qualidade,cortada,Degradacao controlada de Cat/03497.jpg (fora do treino),0.61866,Cachorro,0.61866,0.71154,Cachorro
+cand_36_baixa_qualidade_cao_cortado.jpg,baixa_qualidade,cortada,Degradacao controlada de Dog/03497.jpg (fora do treino),0.45625,Gato,0.54375,0.97817,Cachorro
