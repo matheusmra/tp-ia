@@ -3,12 +3,10 @@ import { analyzeWithModel, loadImageElement } from "../ml/cnnEngine";
 import type { InferenceResult, ItemLimite, LimitCategory, StationId } from "../types";
 import { AttentionPhoto } from "./AttentionPhoto";
 import { CertaintyScale } from "./CertaintyScale";
-import { FacilitatorNote } from "./FacilitatorNote";
 import { IconAlert, IconArrowRight, IconCheck } from "./Icons";
 
 interface StationLimitsProps {
   limites: ItemLimite[];
-  showGuide: boolean;
   onNavigate: (next: StationId) => void;
 }
 
@@ -25,7 +23,6 @@ const CATEGORY_LABELS: { id: CategoryFilter; label: string }[] = [
 
 export function StationLimits({
   limites,
-  showGuide,
   onNavigate,
 }: StationLimitsProps) {
   const [filter, setFilter] = useState<CategoryFilter>("todas");
@@ -128,13 +125,6 @@ export function StationLimits({
           <IconArrowRight className="icon-16" />
         </button>
       </div>
-
-      <FacilitatorNote
-        visible={showGuide}
-        timing="Estação 3 - 10 minutos"
-        sayAloud="Antes de apertar o botão para revelar: o que vocês acham que ela vai responder para esta imagem? Ela deveria saber dizer 'não sei', mas foi programada para sempre escolher entre duas caixas."
-        technicalNote="Camada final sigmoid devolve um único número em [0, 1]. Qualquer entrada fora da distribuição de cães e gatos é forçada para um dos dois rótulos (ex.: lobo 99,3% cachorro; desenho de cachorro 64,1%; foto borrada de cão sai 88,2% gato)."
-      />
 
       <div className="filter-bar" role="tablist" aria-label="Categorias de imagens difíceis">
         {CATEGORY_LABELS.map((cat) => (

@@ -1,12 +1,10 @@
 import { useEffect, useState } from "react";
 import type { PollEntry, TrustLevel } from "../types";
-import { FacilitatorNote } from "./FacilitatorNote";
 import { IconCheck, IconDownload } from "./Icons";
 
 interface StationDiscussionProps {
   perguntas: string[];
   fraseFinal: string;
-  showGuide: boolean;
 }
 
 const STORAGE_KEY = "oficina_ia_pesquisa_v1";
@@ -37,7 +35,6 @@ function loadSavedEntries(): PollEntry[] {
 export function StationDiscussion({
   perguntas,
   fraseFinal,
-  showGuide,
 }: StationDiscussionProps) {
   const [entries, setEntries] = useState<PollEntry[]>(() => loadSavedEntries());
   const [antes, setAntes] = useState<TrustLevel>("muito");
@@ -133,13 +130,6 @@ export function StationDiscussion({
           </p>
         </div>
       </div>
-
-      <FacilitatorNote
-        visible={showGuide}
-        timing="Estação 5 - 5 a 10 minutos"
-        sayAloud="Para fechar: vocês confiariam em uma IA assim para algo importante na saúde, no crédito ou na justiça? O que precisamos cobrar antes de colocar uma IA para decidir sobre pessoas?"
-        technicalNote="As respostas da pesquisa rápida ficam salvas apenas no navegador (localStorage). Ao final da oficina, clique em 'Baixar CSV' para anexar os gráficos e relatos no formulário do APC."
-      />
 
       <blockquote className="closing-quote">
         "{fraseFinal}"

@@ -1,18 +1,15 @@
 import { useEffect, useState } from "react";
 import { extractPixelSample, loadImageElement } from "../ml/cnnEngine";
 import type { AmostraTreino, PixelSample, StationId } from "../types";
-import { FacilitatorNote } from "./FacilitatorNote";
 import { IconArrowRight, IconEye, IconGrid } from "./Icons";
 
 interface StationTrainProps {
   amostras: AmostraTreino[];
-  showGuide: boolean;
   onNavigate: (next: StationId) => void;
 }
 
 export function StationTrain({
   amostras,
-  showGuide,
   onNavigate,
 }: StationTrainProps) {
   const normalSamples = amostras.filter(
@@ -66,13 +63,6 @@ export function StationTrain({
           <IconArrowRight className="icon-16" />
         </button>
       </div>
-
-      <FacilitatorNote
-        visible={showGuide}
-        timing="Estação 1 - 5 minutos"
-        sayAloud="Ensinamos este programa a diferenciar cães e gatos mostrando milhares de fotos para ele. Vamos ver o que ele estudou antes de testar se aprendeu?"
-        technicalNote="CNN da Lista 8 adaptada para imagens 150x150 RGB. A IA Padrão treinou com 2.400 exemplos equilibrados (1.200 cães e 1.200 gatos) e atingiu 75,8% de acertos em teste balanceado."
-      />
 
       <div className="workbench-two-col">
         <div className="bench-viewer">

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { IconBook, IconCheck, IconLoupe } from "./components/Icons";
+import { IconCheck, IconLoupe } from "./components/Icons";
 import { StationBias } from "./components/StationBias";
 import { StationDiscussion } from "./components/StationDiscussion";
 import { StationHits } from "./components/StationHits";
@@ -12,20 +12,18 @@ interface StationDef {
   id: StationId;
   step: string;
   label: string;
-  duration: string;
 }
 
 const STATIONS: StationDef[] = [
-  { id: "treino", step: "1", label: "O que a IA estudou", duration: "5 min" },
-  { id: "acertos", step: "2", label: "A IA acerta", duration: "5 min" },
-  { id: "limites", step: "3", label: "Os limites", duration: "10 min" },
-  { id: "vies", step: "4", label: "O viés", duration: "10 min" },
-  { id: "conversa", step: "5", label: "Conversa e pesquisa", duration: "5-10 min" },
+  { id: "treino", step: "1", label: "O que a IA estudou" },
+  { id: "acertos", step: "2", label: "A IA acerta" },
+  { id: "limites", step: "3", label: "Os limites" },
+  { id: "vies", step: "4", label: "O viés" },
+  { id: "conversa", step: "5", label: "Conversa e pesquisa" },
 ];
 
 export default function App() {
   const [station, setStation] = useState<StationId>("treino");
-  const [showGuide, setShowGuide] = useState<boolean>(false);
   const [catalogo, setCatalogo] = useState<CatalogoResultados | null>(null);
   const [catalogError, setCatalogError] = useState<string | null>(null);
   const [modelsReady, setModelsReady] = useState<boolean>(false);
@@ -99,16 +97,6 @@ export default function App() {
               {modelsReady && <IconCheck className="icon-14" />}
               <span>{readinessLabel}</span>
             </span>
-
-            <button
-              type="button"
-              className={`btn-guide-toggle ${showGuide ? "is-on" : ""}`}
-              onClick={() => setShowGuide((prev) => !prev)}
-              aria-pressed={showGuide}
-            >
-              <IconBook className="icon-16" />
-              <span>{showGuide ? "Ocultar guia do mediador" : "Guia do mediador"}</span>
-            </button>
           </div>
         </div>
 
@@ -127,7 +115,6 @@ export default function App() {
                   <span className="station-num mono">{item.step}</span>
                   <span className="station-tab-text">
                     <strong>{item.label}</strong>
-                    <small>{item.duration}</small>
                   </span>
                 </button>
               );
@@ -148,7 +135,6 @@ export default function App() {
         {catalogo && station === "treino" && (
           <StationTrain
             amostras={catalogo.amostras_treino}
-            showGuide={showGuide}
             onNavigate={setStation}
           />
         )}
@@ -156,7 +142,6 @@ export default function App() {
         {catalogo && station === "acertos" && (
           <StationHits
             acertos={catalogo.acertos}
-            showGuide={showGuide}
             onNavigate={setStation}
           />
         )}
@@ -164,7 +149,6 @@ export default function App() {
         {catalogo && station === "limites" && (
           <StationLimits
             limites={catalogo.limites}
-            showGuide={showGuide}
             onNavigate={setStation}
           />
         )}
@@ -174,7 +158,6 @@ export default function App() {
             amostras={catalogo.amostras_treino}
             vies={catalogo.vies}
             resumo={catalogo.resumo_modelos}
-            showGuide={showGuide}
             onNavigate={setStation}
           />
         )}
@@ -183,7 +166,6 @@ export default function App() {
           <StationDiscussion
             perguntas={catalogo.perguntas_conversa}
             fraseFinal={catalogo.frase_final}
-            showGuide={showGuide}
           />
         )}
       </main>

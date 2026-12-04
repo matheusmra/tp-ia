@@ -3,16 +3,14 @@ import { analyzeWithModel, loadImageElement } from "../ml/cnnEngine";
 import type { InferenceResult, ItemAcerto, StationId } from "../types";
 import { AttentionPhoto } from "./AttentionPhoto";
 import { CertaintyScale } from "./CertaintyScale";
-import { FacilitatorNote } from "./FacilitatorNote";
 import { IconArrowRight, IconCamera, IconCheck, IconShield } from "./Icons";
 
 interface StationHitsProps {
   acertos: ItemAcerto[];
-  showGuide: boolean;
   onNavigate: (next: StationId) => void;
 }
 
-export function StationHits({ acertos, showGuide, onNavigate }: StationHitsProps) {
+export function StationHits({ acertos, onNavigate }: StationHitsProps) {
   const [selectedIdx, setSelectedIdx] = useState(0);
   const [customUrl, setCustomUrl] = useState<string | null>(null);
   const [customName, setCustomName] = useState<string>("");
@@ -128,13 +126,6 @@ export function StationHits({ acertos, showGuide, onNavigate }: StationHitsProps
           <IconArrowRight className="icon-16" />
         </button>
       </div>
-
-      <FacilitatorNote
-        visible={showGuide}
-        timing="Estação 2 - 5 minutos"
-        sayAloud="Peçam para alguém mostrar a foto do cachorro ou do gato no celular ou escolham um destes exemplos. Reparem na certeza altíssima quando a imagem é parecida com o que ela estudou."
-        technicalNote="Inferência executada localmente em TensorFlow.js sobre canvas 150x150. Nenhuma imagem sai do dispositivo do usuário."
-      />
 
       <div className="workbench-two-col">
         <div className="bench-viewer">

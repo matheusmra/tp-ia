@@ -9,14 +9,12 @@ import type {
 } from "../types";
 import { AttentionPhoto } from "./AttentionPhoto";
 import { CertaintyScale } from "./CertaintyScale";
-import { FacilitatorNote } from "./FacilitatorNote";
 import { IconArrowRight, IconCamera, IconShield } from "./Icons";
 
 interface StationBiasProps {
   amostras: AmostraTreino[];
   vies: ItemVies[];
   resumo: ResumoModelos;
-  showGuide: boolean;
   onNavigate: (next: StationId) => void;
 }
 
@@ -24,7 +22,6 @@ export function StationBias({
   amostras,
   vies,
   resumo,
-  showGuide,
   onNavigate,
 }: StationBiasProps) {
   const biasedTrainSamples = amostras.filter(
@@ -138,13 +135,6 @@ export function StationBias({
           <IconArrowRight className="icon-16" />
         </button>
       </div>
-
-      <FacilitatorNote
-        visible={showGuide}
-        timing="Estação 4 - 10 minutos (Bônus de viés)"
-        sayAloud="Agora comparem duas IAs irmãs na mesma foto. A IA Enviesada não é 'malvada': ela apenas ligou cor escura a cachorro e cor clara a gato porque foi isso que mostramos nos exemplos dela."
-        technicalNote="cnn_enviesada usou exatamente a mesma arquitetura construir_cnn da Lista 8, treinada em 1.800 fotos enviesadas (900 cães escuros + 900 gatos claros). Nos subgrupos fora do viés, acerta 3,4% em cães claros e 0,0% em gatos escuros."
-      />
 
       <div className="bias-diet-grid">
         <div className="diet-panel">

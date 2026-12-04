@@ -166,21 +166,3 @@ export function IconArrowRight(props: IconProps) {
     </svg>
   );
 }
-
-export function IconBook(props: IconProps) {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={1.75}
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-      {...props}
-    >
-      <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5V5.5Z" />
-      <path d="M4 19a2.5 2.5 0 0 1 2.5-2.5H20" />
-    </svg>
-  );
-}
